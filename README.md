@@ -1,6 +1,6 @@
 # DSA in CPP
 
-C++ algorithms with worked examples, complexity notes and tests.
+C algorithms with worked examples, complexity notes and tests.
 
 [View the starter example](binary_search.cpp)
 
